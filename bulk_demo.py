@@ -66,8 +66,7 @@ ES_ENDPOINT = "https://test-python-8-15-2-5d01e1.es.us-central1.gcp.cloud.es.io"
 
 # Auth Option 1: API key auth
 API_KEY = "your_api_key=="
-API_KEY = "MnctdHJaMEJ0THlGNDFtYlRHX2I6RS00cGVRT3ZTeS1jX09PdDBOOWlKQQ=="
-
+ 
 # Option 2: Username/password (comment out API key above and uncomment below)
 # USERNAME = "elastic"
 # PASSWORD = "YOUR_PASSWORD"
@@ -163,7 +162,7 @@ def main():
         resp = client.bulk(operations=operations, refresh=True)
     except ApiError as e:
         logger.error(
-            "Bulk request failed | error_type=ApiError | payload=%s",_exception_to_json(e)
+            "Bulk request failed - error_type=ApiError,  payload=%s",_exception_to_json(e)
         )
         sys.exit(1)
 
